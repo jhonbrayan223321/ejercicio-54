@@ -1,0 +1,23 @@
+import tkinter
+from tkinter import messagebox
+
+def saludar():
+    numero = caja.get()
+    mensaje = "Hola " + numero + ", bienvenido"
+    messagebox.showinfo("Saludo", mensaje)
+
+# INTERFAZ GRAFICA
+ventana = tkinter.Tk()
+ventana.title("Saludo personalizado")
+ventana.geometry("300x150")
+
+etiqueta = tkinter.Label(ventana, text="Ingresa tu nombre")
+etiqueta.grid(row=0, column=0, padx=80, pady=10)
+
+caja = tkinter.Entry(ventana)
+caja.grid(row=1, column=0, padx=80, pady=5)
+
+boton = tkinter.Button(ventana, text="Saludar", command=saludar)
+boton.grid(row=2, column=0, pady=10)
+
+ventana.mainloop()
